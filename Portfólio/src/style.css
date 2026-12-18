@@ -585,6 +585,7 @@ section > div{
     gap:0.5rem;
     margin-bottom:1rem;
     transition: transform 0.3s;
+    font-family:"Inter", sans-serif;
     
 }
 

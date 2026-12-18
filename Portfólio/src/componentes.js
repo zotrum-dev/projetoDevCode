@@ -26,7 +26,7 @@ export function hero() {
                 <p>Desenvolvedor Front-end em constante evolução, com conhecimentos em HTML, CSS e JavaScript. Tenho interesse na criação de interfaces modernas, responsivas e funcionais, buscando unir uma boa experiência visual à organização e eficiência do código.</p>
                 <p>Venho desenvolvendo meus conhecimentos por meio de estudos e projetos práticos, explorando diferentes possibilidades do desenvolvimento web e aprimorando minhas habilidades a cada novo desafio.</p>
                 <ul>
-                    <li><a href="Portfólio/pages/zotrum/index.html">Ver projetos</a></li>
+                    <li><a href="https://zotrum.netlify.app" target="_blank">Ver projeto</a></li>
                     <li><a class="a-hero2" href="https://wa.me/5573981459793?text" target="_blank">Entrar em contato</a></li>
                 </ul>
                 </div>
